@@ -1,0 +1,763 @@
+[
+  {
+    "code": "N",
+    "order": 1,
+    "direction": "NORTH",
+    "title": "THE WEALTH & OPPORTUNITY CONDUIT",
+    "emoji": "🌊",
+    "element": "Water (Jal)",
+    "guna": "Sattva-Rajas",
+    "planet": "Mercury (Budh)",
+    "planets": [
+      "mercury"
+    ],
+    "elements": [
+      "water"
+    ],
+    "gunas": [
+      "sattva",
+      "rajas"
+    ],
+    "deity": "Kuber",
+    "en": {
+      "core": "Job growth, new customers, business profit, and regular money flow.",
+      "planet_label": "Mercury",
+      "planet": "Makes your mind sharp for business and money calculations.",
+      "home": "Brings job promotions, salary hikes, and steady income. Junk or red color here stops money growth.",
+      "office": "Brings new buyers and orders. A toilet here stops business deals.",
+      "health": "Controls ears, throat, thyroid, skin, and body fluids.",
+      "danger": "Job gets stuck, no new work, money stops coming, and throat or thyroid problems.",
+      "suitable": "Office, reception, cash counter, accounts section, workspace, open space, and properly planned water features.",
+      "avoid": "Excess clutter, heavy storage, blocked windows, waste accumulation, and dirty or damaged water taps. Keep the space clean, open and well-organised."
+    },
+    "hi": {
+      "core": "नौकरी में तरक्की, नए ग्राहक, व्यापार में मुनाफा और लगातार पैसा आना।",
+      "planet_label": "बुध",
+      "planet": "हिसाब-किताब, बातचीत और व्यापार करने की समझ को तेज करता है।",
+      "home": "नौकरी में प्रमोशन, सैलरी बढ़ना और घर में पैसा आना तय करता है। यहाँ कबाड़ या लाल रंग होने से तरक्की रुक जाती है।",
+      "office": "नए ग्राहक और ऑर्डर लाता है। यहाँ टॉयलेट होने से काम-धंधा ठप होने लगता है।",
+      "health": "कान, गला, थायरॉइड और त्वचा को ठीक रखता है।",
+      "danger": "काम-धंधा रुक जाना, प्रमोशन अटकना, पैसा फंसना और गले या थायरॉइड की बीमारी।",
+      "suitable": "ऑफिस, रिसेप्शन, कैश काउंटर, अकाउंट्स सेक्शन, काम करने की जगह, खुली जगह और सही तरीके से बने पानी के स्रोत।",
+      "avoid": "ज़्यादा सामान, भारी स्टोरेज, बंद खिड़कियाँ, कचरा जमा करना और गंदे या खराब पानी के नल रखने से बचें। जगह को साफ़, खुला और व्यवस्थित रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "NNE",
+    "order": 2,
+    "direction": "NORTH-NORTH-EAST",
+    "title": "THE CELLULAR IMMUNITY SHIELD",
+    "emoji": "🛡️",
+    "element": "Water (Jal)",
+    "guna": "Sattva",
+    "planet": "Mercury–Jupiter (Budh–Guru)",
+    "planets": [
+      "mercury",
+      "jupiter"
+    ],
+    "elements": [
+      "water"
+    ],
+    "gunas": [
+      "sattva"
+    ],
+    "deity": "Aditi & Bhujang",
+    "en": {
+      "core": "Strong immunity, fast recovery from sickness, and long life.",
+      "planet_label": "Mercury–Jupiter",
+      "planet": "Gives healing power and protects life.",
+      "home": "Keep medicines here so they work fast. A kitchen or toilet here makes sickness last longer.",
+      "office": "Keeps workers healthy and active. If wrong, staff falls sick often.",
+      "health": "Controls body immunity (fighting power) and blood cleaning.",
+      "danger": "Falling sick again and again, slow healing, and medicines not working properly.",
+      "suitable": "Medicine box, first-aid kit, drinking water, health supplements, and light airy sitting area.",
+      "avoid": "Toilet, kitchen stove, heavy storage, dustbins, and dark red or yellow colors. Keep the area clean and fresh."
+    },
+    "hi": {
+      "core": "बीमारी से लड़ने की ताकत, जल्दी ठीक होना और लंबी उम्र।",
+      "planet_label": "बुध–गुरु",
+      "planet": "शरीर को ठीक करने और जीवन बचाने की शक्ति देता है।",
+      "home": "यहाँ दवाइयाँ रखने से वे जल्दी असर करती हैं। यहाँ रसोई या टॉयलेट होने से बीमारी जल्दी ठीक नहीं होती।",
+      "office": "कर्मचारियों को स्वस्थ और फुर्तीला रखता है। दोष होने पर स्टाफ बार-बार बीमार पड़ता है।",
+      "health": "शरीर की ताकत (Immunity) और खून की सफाई को संभालता है।",
+      "danger": "बार-बार बीमार पड़ना, बीमारी देर से ठीक होना और दवाइयों का असर न होना।",
+      "suitable": "दवाई का डिब्बा, फर्स्ट-एड किट, पीने का पानी, हेल्थ सप्लीमेंट्स और हल्की हवादार बैठने की जगह।",
+      "avoid": "टॉयलेट, रसोई का चूल्हा, भारी स्टोरेज, कूड़ेदान और गहरा लाल या पीला रंग रखने से बचें। इस जगह को साफ़ और ताज़ा रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "NE",
+    "order": 3,
+    "direction": "NORTH-EAST",
+    "title": "THE COSMIC CROWN OF VISION",
+    "emoji": "👑",
+    "element": "Water (Jal)",
+    "guna": "Sattva",
+    "planet": "Jupiter & Ketu (Guru & Ketu)",
+    "planets": [
+      "jupiter",
+      "ketu"
+    ],
+    "elements": [
+      "water"
+    ],
+    "gunas": [
+      "sattva"
+    ],
+    "deity": "Guru Brihaspati & Sikhi",
+    "en": {
+      "core": "Clear thinking, good ideas, wisdom, and peace of mind.",
+      "planet_label": "Jupiter & Ketu",
+      "planet": "Gives wisdom, right decisions, and God's blessings.",
+      "home": "Keep this corner clean and open for family peace. Toilets or stairs here cause tension and wrong decisions.",
+      "office": "Gives smart business ideas to the owner. Heavy machines or junk here cause big losses.",
+      "health": "Controls the brain, nerves, and eyes.",
+      "danger": "Confusion, unable to take decisions, head/nerve problems, weak eyesight, and deep sadness.",
+      "suitable": "Temple (Puja room), meditation space, clean open verandah, underground water tank, and quiet reading corner.",
+      "avoid": "Toilet, septic tank, staircase, kitchen, shoe rack, heavy cupboards, and clutter. Keep this corner sacred, bright, and open."
+    },
+    "hi": {
+      "core": "दिमाग साफ रहना, अच्छे विचार आना, समझदारी और मन की शांति।",
+      "planet_label": "गुरु एवं केतु",
+      "planet": "सही फैसला लेने की समझ और भगवान की कृपा दिलाता है।",
+      "home": "इसे साफ और खाली रखने से घर में सुख-शांति रहती है। यहाँ टॉयलेट या सीढ़ी होने से टेंशन और गलत फैसले होते हैं।",
+      "office": "मालिक को व्यापार बढ़ाने के नए तरीके सूझते हैं। भारी मशीन या कबाड़ होने से बड़ा नुकसान होता है।",
+      "health": "दिमाग, नसों और आंखों को स्वस्थ रखता है।",
+      "danger": "दिमाग उलझा रहना, सही फैसला न ले पाना, दिमाग या आंखों की बीमारी और गहरा तनाव।",
+      "suitable": "मंदिर (पूजा घर), ध्यान लगाने की जगह, साफ़ खुला बरामदा, भूमिगत पानी की टंकी और शांत बैठने की जगह।",
+      "avoid": "टॉयलेट, सेप्टिक टैंक, सीढ़ियाँ, रसोई, जूते-चप्पल, भारी अलमारी और कबाड़ रखने से बचें। इस कोने को पवित्र, रोशन और खुला रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "ENE",
+    "order": 4,
+    "direction": "EAST-NORTH-EAST",
+    "title": "THE SPARK OF EUPHORIA & REJUVENATION",
+    "emoji": "⚡",
+    "element": "Air-Water (Vayu-Jal)",
+    "guna": "Sattva-Rajas",
+    "planet": "Jupiter–Sun (Guru–Surya)",
+    "planets": [
+      "jupiter",
+      "sun"
+    ],
+    "elements": [
+      "air",
+      "water"
+    ],
+    "gunas": [
+      "sattva",
+      "rajas"
+    ],
+    "deity": "Parjanya & Jayanta",
+    "en": {
+      "core": "Happiness, fresh mood, fun, and family joy.",
+      "planet_label": "Jupiter–Sun",
+      "planet": "Brings morning freshness and a happy mood.",
+      "home": "Keeps everyone cheerful. Dark corners or junk here make people feel sad even if they have money.",
+      "office": "Keeps workers happy and energetic. If wrong, staff fights and leaves the job.",
+      "health": "Controls skin glow and body energy.",
+      "danger": "Laziness, feeling tired all day, dull skin, and no happiness in life.",
+      "suitable": "Family lounge, kids' play area, indoor green plants, creative studio, and morning sunlight windows.",
+      "avoid": "Toilet, dustbin, broken items, dark curtains, and heavy junk storage. Keep the space bright, lively, and clutter-free."
+    },
+    "hi": {
+      "core": "मन खुश रहना, ताजगी, हंसी-खुशी और परिवार में प्यार।",
+      "planet_label": "गुरु–सूर्य",
+      "planet": "सुबह की ताजगी और मन में नई उमंग भरता है।",
+      "home": "घर के लोगों को खुश रखता है। यहाँ अंधेरा या कबाड़ होने पर पैसा होने के बाद भी मन उदास रहता है।",
+      "office": "कर्मचारियों में काम करने का जोश बनाए रखता है। दोष होने पर ऑफिस में झगड़े होते हैं।",
+      "health": "चेहरे की चमक और शरीर की फुर्ती बनाए रखता है।",
+      "danger": "हर समय आलस्य, थकान, चेहरे की चमक खत्म होना और जीवन में उदासी रहना।",
+      "suitable": "परिवार के बैठने की जगह, बच्चों के खेलने की जगह, हरे पौधे, क्रिएटिव स्टूडियो और सुबह की धूप वाली खिड़कियाँ।",
+      "avoid": "टॉयलेट, कूड़ेदान, टूटा-फूटा सामान, गहरे रंग के पर्दे और भारी कबाड़ रखने से बचें। जगह को रोशन, खुशहाल और साफ़ रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "E",
+    "order": 5,
+    "direction": "EAST",
+    "title": "THE BRIDGE OF INFLUENCE & AUTHORITY",
+    "emoji": "🌐",
+    "element": "Air (Vayu)",
+    "guna": "Sattva-Rajas",
+    "planet": "Sun (Surya)",
+    "planets": [
+      "sun"
+    ],
+    "elements": [
+      "air"
+    ],
+    "gunas": [
+      "sattva",
+      "rajas"
+    ],
+    "deity": "Indra",
+    "en": {
+      "core": "Respect in society, government help, and good connections.",
+      "planet_label": "Sun",
+      "planet": "Gives fame, leadership, and support from big officers.",
+      "home": "Open windows or doors here bring respect and helpful friends. Blocking East cuts, you off from society.",
+      "office": "Helps in government approvals and big partnerships. Defects cause government trouble.",
+      "health": "Controls the heart, lungs, chest, bones, and right eye.",
+      "danger": "No respect, feeling lonely, heart or breathing issues, weak bones, and government problems.",
+      "suitable": "Main entrance, living room, guest seating, public relations desk, large windows, and balcony.",
+      "avoid": "Toilet, high boundary walls blocking sunlight, heavy iron junk, and dark storage rooms. Keep the East open to morning light."
+    },
+    "hi": {
+      "core": "समाज में इज्जत, सरकारी कामों में सफलता और बड़े लोगों से जान-पहचान।",
+      "planet_label": "सूर्य",
+      "planet": "मान-सम्मान, नेतृत्व और सरकारी अधिकारियों से सहयोग दिलाता है।",
+      "home": "यहाँ खिड़की या दरवाजा होने से समाज में इज्जत बढ़ती है। पूर्व बंद होने पर परिवार अकेला पड़ जाता है।",
+      "office": "सरकारी लाइसेंस और बड़े व्यापारियों से जुड़ने में मदद करता है। दोष होने पर सरकारी अड़चनें आती हैं।",
+      "health": "दिल (Heart), फेफड़े, छाती, हड्डियां और दाईं आंख को मजबूत रखता है।",
+      "danger": "मान-सम्मान में कमी, अकेलापन, दिल या सांस की बीमारी, हड्डियां कमजोर होना और सरकारी झंझट।",
+      "suitable": "मुख्य दरवाज़ा, बैठक कक्ष (लिविंग रूम), मेहमानों के बैठने की जगह, जनसंपर्क डेस्क, बड़ी खिड़कियाँ और बालकनी।",
+      "avoid": "टॉयलेट, धूप रोकने वाली ऊँची दीवारें, लोहे का भारी कबाड़ और अंधेरे स्टोर रूम से बचें। पूर्व दिशा को सुबह की रोशनी के लिए खुला रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "ESE",
+    "order": 6,
+    "direction": "EAST-SOUTH-EAST",
+    "title": "THE ENGINE OF CHURNING & ANXIETY",
+    "emoji": "⚙️",
+    "element": "Air-Fire (Vayu-Agni)",
+    "guna": "Rajas",
+    "planet": "Sun–Venus Friction (Surya–Shukra)",
+    "planets": [
+      "sun",
+      "venus"
+    ],
+    "elements": [
+      "air",
+      "fire"
+    ],
+    "gunas": [
+      "rajas"
+    ],
+    "deity": "Satya & Brisha",
+    "en": {
+      "core": "Deep thinking, checking details, and solving tough problems.",
+      "planet_label": "Sun–Venus",
+      "planet": "Makes the brain think very fast and deeply.",
+      "home": "Sleeping here causes overthinking, tension, fights, high BP, and sugar (diabetes).",
+      "office": "Best place for accounts and checking work. Client meetings here cause arguments.",
+      "health": "Controls the thinking brain, pancreas, and sugar (insulin) levels.",
+      "danger": "Overthinking all night, restlessness, high BP, diabetes (sugar), and family fights.",
+      "suitable": "Mixer-grinder, washing machine, audit and accounts desk, data analysis workstation, and utility storage.",
+      "avoid": "Bedroom, temple, client meeting room, and relaxation lounge. Avoid sleeping or sitting here for long hours."
+    },
+    "hi": {
+      "core": "गहराई से सोचना, बारीकी से जांच करना और कठिन समस्या का हल निकालना।",
+      "planet_label": "सूर्य–शुक्र",
+      "planet": "दिमाग को बहुत तेजी से सोचने और हिसाब लगाने के लिए प्रेरित करता है।",
+      "home": "यहाँ सोने से दिमाग हर समय चिंता में उलझा रहता है, जिससे लड़ाई-झगड़ा, हाई बीपी और शुगर की बीमारी होती है।",
+      "office": "हिसाब-किताब (Accounts) के लिए यह सबसे अच्छी जगह है। यहाँ ग्राहक से बात करने पर बहस होती है।",
+      "health": "दिमाग, पाचन रस और शरीर में शुगर (इंसुलिन) को संभालता है।",
+      "danger": "रात भर ज्यादा सोचना, बेचैनी, हाई बीपी, डायबिटीज (शुगर) और घर में झगड़े।",
+      "suitable": "मिक्सर-ग्राइंडर, वॉशिंग मशीन, ऑडिट और अकाउंट्स डेस्क, डेटा जांचने की जगह और रोज़मर्रा के सामान का स्टोरेज।",
+      "avoid": "बेडरूम (सोने का कमरा), मंदिर, क्लाइंट मीटिंग रूम और आराम करने की जगह बनाने से बचें। यहाँ सोने या लंबे समय तक बैठने से बचें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "SE",
+    "order": 7,
+    "direction": "SOUTH-EAST",
+    "title": "THE CASH-FLOW & VITALITY REACTOR",
+    "emoji": "🔥",
+    "element": "Fire (Agni)",
+    "guna": "Rajas",
+    "planet": "Venus (Shukra)",
+    "planets": [
+      "venus"
+    ],
+    "elements": [
+      "fire"
+    ],
+    "gunas": [
+      "rajas"
+    ],
+    "deity": "Agni",
+    "en": {
+      "core": "Cash in hand, fast work energy, luxury, and husband-wife love.",
+      "planet_label": "Venus",
+      "planet": "Brings cash flow, comfort, beauty, and good health for women.",
+      "home": "Best place for the kitchen. Water (toilets, blue/black color) here causes accidents, operations, and cash shortage.",
+      "office": "Keeps cash rotating and recovers stuck payments. Water defects freeze market payments.",
+      "health": "Controls the stomach, food digestion, reproductive health, and blood pressure.",
+      "danger": "No cash in hand, stuck money, accidents, fire risk, surgeries/operations, and anger.",
+      "suitable": "Kitchen stove, electrical main switchboard, inverter, generator, pantry, and billing counter.",
+      "avoid": "Toilet, underground water tank, boring/well, blue or black colors, and wet clutter. Keep this fire zone dry, warm, and well-maintained."
+    },
+    "hi": {
+      "core": "हाथ में नकद पैसा रहना, काम में फुर्ती, सुख-सुविधा और पति-पत्नी में प्यार।",
+      "planet_label": "शुक्र",
+      "planet": "नकद धन, सुख-सुविधा और घर की महिलाओं की सेहत को अच्छा रखता है।",
+      "home": "रसोई (Kitchen) के लिए सबसे अच्छी जगह है। यहाँ पानी (टॉयलेट, नीला/काला रंग) आने से दुर्घटना, ऑपरेशन और पैसों की तंगी होती है।",
+      "office": "रोज की नकदी और उधार पैसा वापस दिलाता है। यहाँ पानी होने पर बाजार में पैसा फंस जाता है।",
+      "health": "पेट, खाना पचाने की शक्ति और ब्लड प्रेशर को ठीक रखता है।",
+      "danger": "नकद पैसों की तंगी, पैसा फंसना, दुर्घटना, आग का डर, ऑपरेशन/सर्जरी और बहुत ज्यादा गुस्सा।",
+      "suitable": "रसोई का चूल्हा, बिजली का मेन स्विचबोर्ड, इन्वर्टर, जनरेटर, पैंट्री और बिलिंग काउंटर।",
+      "avoid": "टॉयलेट, भूमिगत पानी की टंकी, बोरिंग/कुआँ, नीला या काला रंग और सीलन/गंदगी से बचें। इस अग्नि क्षेत्र को सूखा और व्यवस्थित रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "SSE",
+    "order": 8,
+    "direction": "SOUTH-SOUTH-EAST",
+    "title": "THE FORGE OF COURAGE & STAMINA",
+    "emoji": "🦁",
+    "element": "Fire (Agni)",
+    "guna": "Rajas",
+    "planet": "Venus–Mars (Shukra–Mangal)",
+    "planets": [
+      "venus",
+      "mars"
+    ],
+    "elements": [
+      "fire"
+    ],
+    "gunas": [
+      "rajas"
+    ],
+    "deity": "Pusha & Vithatha",
+    "en": {
+      "core": "Courage, self-confidence, body strength, and bold decisions.",
+      "planet_label": "Venus–Mars",
+      "planet": "Gives fearless power and strong willpower to finish work.",
+      "home": "Makes family members brave and confident. Cuts or water here make people fearful and weak.",
+      "office": "Helps grow business boldly and beat competitors. If wrong, owners fear taking big steps.",
+      "health": "Controls muscles, blood strength, and body stamina.",
+      "danger": "Fear, low self-confidence, body weakness, tiredness, and hesitation.",
+      "suitable": "Home gym, exercise equipment, kitchen area, sales team seating, and bright warm lighting.",
+      "avoid": "Toilet, water storage, blue/black paint, and broken or unused items. Keep the zone active, strong, and clutter-free."
+    },
+    "hi": {
+      "core": "निडरता, आत्मविश्वास, शारीरिक ताकत और बड़े फैसले लेने की हिम्मत।",
+      "planet_label": "शुक्र–मंगल",
+      "planet": "मन में निडरता और काम पूरा करने की जबरदस्त ताकत देता है।",
+      "home": "घर के सदस्यों को निडर और मजबूत बनाता है। यहाँ कटाव या पानी होने से इंसान डरपोक और कमजोर रहता है।",
+      "office": "व्यापार को आगे बढ़ाने और मुकाबले में जीतने की शक्ति देता है। दोष होने पर मालिक बड़ा कदम उठाने से डरता है।",
+      "health": "मांसपेशियों की ताकत, खून की शक्ति और शरीर का दम बनाए रखता है।",
+      "danger": "मन में डर रहना, आत्मविश्वास की कमी, शारीरिक कमजोरी और हर काम में हिचकिचाहट।",
+      "suitable": "घर का जिम, कसरत का सामान, रसोई का हिस्सा, सेल्स टीम के बैठने की जगह और तेज़ रोशनी।",
+      "avoid": "टॉयलेट, पानी की टंकी, नीला/काला रंग और टूटा या बेकार सामान रखने से बचें। इस जगह को ऊर्जावान और साफ़ रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "S",
+    "order": 9,
+    "direction": "SOUTH",
+    "title": "THE THRONE OF FAME & DEEP REST",
+    "emoji": "🏆",
+    "element": "Fire-Earth (Agni-Prithvi)",
+    "guna": "Rajas-Tamas",
+    "planet": "Mars (Mangal)",
+    "planets": [
+      "mars"
+    ],
+    "elements": [
+      "fire",
+      "earth"
+    ],
+    "gunas": [
+      "rajas",
+      "tamas"
+    ],
+    "deity": "Yama",
+    "en": {
+      "core": "Fame, brand name, power, and deep peaceful sleep.",
+      "planet_label": "Mars",
+      "planet": "Gives discipline, property, courage, and public fame.",
+      "home": "A bedroom here gives deep rest and respect. Water or junk causes sleepless nights and false blame.",
+      "office": "Builds a strong brand name and trust. Defects bring bad name and legal notices.",
+      "health": "Controls the liver, blood, thighs, and deep sleep cycle.",
+      "danger": "Cannot sleep at night, bad reputation, court notices, liver issues, and no credit for hard work.",
+      "suitable": "Bedroom for relaxation, brand logo display, awards/certificates wall, and senior manager cabin.",
+      "avoid": "Toilet, underground water tank, mirrors facing the bed, and garbage accumulation. Keep the space calm, grounded, and tidy."
+    },
+    "hi": {
+      "core": "नाम और शोहरत, ब्रांड की पहचान, अधिकार और रात में गहरी नींद।",
+      "planet_label": "मंगल",
+      "planet": "अनुशासन, जमीन-जायदाद, हिम्मत और समाज में नाम दिलाता है।",
+      "home": "यहाँ बेडरूम होने से गहरी नींद और इज्जत मिलती है। पानी या कबाड़ होने से नींद उड़ जाती है और झूठे आरोप लगते हैं।",
+      "office": "दुकान या कंपनी का नाम मशहूर करता है। दोष होने पर बदनामी और कानूनी नोटिस आते हैं।",
+      "health": "लिवर, खून, जांघों और गहरी नींद को संभालता है।",
+      "danger": "रात में नींद न आना, बदनामी होना, कोर्ट-कचहरी के नोटिस, लिवर की कमजोरी और मेहनत का फल न मिलना।",
+      "suitable": "आराम के लिए बेडरूम, ब्रांड लोगो डिस्प्ले, पुरस्कार/सर्टिफिकेट की दीवार और सीनियर मैनेजर का केबिन।",
+      "avoid": "टॉयलेट, भूमिगत पानी की टंकी, बिस्तर के सामने शीशा और कचरा जमा करने से बचें। जगह को शांत, मज़बूत और साफ़ रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "SSW",
+    "order": 10,
+    "direction": "SOUTH-SOUTH-WEST",
+    "title": "THE VORTEX OF DISPOSAL & RELEASE",
+    "emoji": "🌪️",
+    "element": "Earth (Prithvi)",
+    "guna": "Tamas",
+    "planet": "Mars–Rahu Axis (Mangal–Rahu)",
+    "planets": [
+      "mars",
+      "rahu"
+    ],
+    "elements": [
+      "earth"
+    ],
+    "gunas": [
+      "tamas"
+    ],
+    "deity": "Gandharva",
+    "en": {
+      "core": "Throwing out waste, clearing bad habits, and controlling extra expenses.",
+      "planet_label": "Mars–Rahu",
+      "planet": "Removes toxins and waste from life.",
+      "home": "Best place for a toilet. Big Warning: Never sleep or keep money/temple here—it causes heavy loss, suicidal thoughts, and untimely death (Akal Mrityu).",
+      "office": "Best for washrooms and scrap. Never sit the owner or keep cash here, or business will go into loss.",
+      "health": "Controls the large intestine (colon) and waste removal from the body.",
+      "danger": "Heavy money loss, wasteful spending, suicidal thoughts, and risk of untimely death (if bedroom is here).",
+      "suitable": "Toilet, washroom, dustbin, scrap storage, and waste disposal area.",
+      "avoid": "Bedroom, temple, cash locker, study table, and main entrance. Never sleep or store valuables here."
+    },
+    "hi": {
+      "core": "गंदगी बाहर निकालना, बुरी आदतें छोड़ना और फालतू खर्च रोकना।",
+      "planet_label": "मंगल–राहु",
+      "planet": "जीवन की गंदगी और बेकार चीजों को बाहर निकालने का काम करता है।",
+      "home": "टॉयलेट के लिए यह सबसे अच्छी जगह है। बड़ी चेतावनी: यहाँ कभी न सोएं और न तिजोरी/मंदिर रखें—इससे भारी नुकसान, आत्महत्या के विचार और अकाल मृत्यु का खतरा रहता है।",
+      "office": "बाथरूम और कबाड़ रखने के लिए सही है। यहाँ मालिक या गल्ला होने पर व्यापार घाटे में डूब जाता है।",
+      "health": "पेट साफ होने (बड़ी आंत) और शरीर से गंदगी बाहर निकलने की क्रिया को संभालता है।",
+      "danger": "भारी धन नुकसान, फिजूलखर्ची, आत्महत्या के विचार और अकाल मृत्यु का भय (यदि यहाँ बेडरूम हो)।",
+      "suitable": "टॉयलेट, बाथरूम, कूड़ेदान, कबाड़ और बेकार सामान रखने की जगह।",
+      "avoid": "बेडरूम, मंदिर, तिजोरी, पढ़ने की मेज और मुख्य दरवाज़ा बनाने से बचें। यहाँ कभी न सोएं और न कीमती सामान रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "SW",
+    "order": 11,
+    "direction": "SOUTH-WEST",
+    "title": "THE ANCHOR OF STABILITY & BONDING",
+    "emoji": "⛰️",
+    "element": "Earth (Prithvi)",
+    "guna": "Tamas",
+    "planet": "Rahu (North Node)",
+    "planets": [
+      "rahu"
+    ],
+    "elements": [
+      "earth"
+    ],
+    "gunas": [
+      "tamas"
+    ],
+    "deity": "Nairitty Devi",
+    "en": {
+      "core": "Strong marriage, deep trust, job/business stability, and ancestors' blessings.",
+      "planet_label": "Rahu",
+      "planet": "Gives strong roots, mastery in work, and life stability.",
+      "home": "Best for the Master Bedroom. A main door, toilet, or underground water here causes divorce, cheating, and theft.",
+      "office": "Best for the Owner's cabin. Defects cause partner cheating, workers leaving, and theft.",
+      "health": "Controls feet, ankles, bones, and body balance.",
+      "danger": "Divorce, family fights, betrayal by trusted people, unstable career, leg/bone injury, and theft.",
+      "suitable": "Master bedroom, owner/CEO cabin, heavy wardrobes, family photos, and skill/degree certificates.",
+      "avoid": "Main entrance, toilet, underground water tank, kitchen, and open cuts/balconies. Keep this corner heavy, closed, and stable."
+    },
+    "hi": {
+      "core": "पति-पत्नी का मजबूत रिश्ता, गहरा भरोसा, काम में स्थिरता और पितरों का आशीर्वाद।",
+      "planet_label": "राहु",
+      "planet": "जीवन में गहरी जड़ें, काम में महारत और स्थिरता देता है।",
+      "home": "घर के मुखिया के बेडरूम के लिए सबसे उत्तम है। यहाँ मुख्य दरवाजा, टॉयलेट या पानी की टंकी होने से तलाक, धोखा और चोरी होती है।",
+      "office": "मालिक के बैठने की सबसे अच्छी जगह है। दोष होने पर पार्टनर से धोखा, स्टाफ का भागना और चोरी होती है।",
+      "health": "पैर, टखने, हड्डियों के ढांचे और शरीर के संतुलन को मजबूत रखता है।",
+      "danger": "तलाक, रिश्तों में दरार, अपनों से धोखा, काम में अस्थिरता, पैरों/हड्डियों की चोट और चोरी का डर।",
+      "suitable": "घर के मुखिया का मास्टर बेडरूम, मालिक/CEO का केबिन, भारी अलमारी, परिवार की तस्वीरें और डिग्री/सर्टिफिकेट।",
+      "avoid": "मुख्य दरवाज़ा, टॉयलेट, भूमिगत पानी की टंकी, रसोई और खुला कटाव/बालकनी रखने से बचें। इस कोने को भारी, बंद और मज़बूत रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "WSW",
+    "order": 12,
+    "direction": "WEST-SOUTH-WEST",
+    "title": "THE VAULT OF SAVINGS & WISDOM",
+    "emoji": "💎",
+    "element": "Earth-Space (Prithvi-Akasha)",
+    "guna": "Tamas-Sattva",
+    "planet": "Rahu–Saturn Vault (Rahu–Shani)",
+    "planets": [
+      "rahu",
+      "saturn"
+    ],
+    "elements": [
+      "earth",
+      "space"
+    ],
+    "gunas": [
+      "tamas",
+      "sattva"
+    ],
+    "deity": "Duwarish & Sugriv",
+    "en": {
+      "core": "Good study results, sharp memory, money savings, and buying property.",
+      "planet_label": "Rahu–Saturn",
+      "planet": "Locks in knowledge and saves hard-earned money.",
+      "home": "Best for children's study table and money locker. If wrong, money does not stay in hand and kids forget studies.",
+      "office": "Protects company savings and important files. Even if sales are strong, defects can quietly hurt your profits. ",
+      "health": "Controls brain memory and clear speech.",
+      "danger": "Failing exams, zero savings even after earning well, weak memory, and lack of focus.",
+      "suitable": "Children's study table, bookshelves, money safe/locker, property papers, and training room.",
+      "avoid": "Toilet, dustbin, kitchen fire, and scattered books or messy files. Keep the study and savings zone neat and orderly."
+    },
+    "hi": {
+      "core": "पढ़ाई में अच्छे नंबर, तेज याददाश्त, पैसा बचाना और जमीन-मकान बनाना।",
+      "planet_label": "राहु–शनि",
+      "planet": "मेहनत की कमाई को बचाकर रखता है और पढ़ाई को दिमाग में पक्का करता है।",
+      "home": "बच्चों के पढ़ने की मेज और तिजोरी रखने के लिए सबसे अच्छी जगह है। दोष होने पर पैसा नहीं बचता और बच्चे पढ़ा हुआ भूल जाते हैं।",
+      "office": "व्यापार की बचत और जरूरी कागजात सुरक्षित रखता है। दोष होने पर अच्छी बिक्री के बाद भी मुनाफा नहीं बचता।",
+      "health": "दिमाग की याददाश्त और साफ बोलने की शक्ति को संभालता है।",
+      "danger": "परीक्षा में असफलता, अच्छी कमाई के बाद भी बचत न होना, कमजोर याददाश्त और पढ़ाई में मन न लगना।",
+      "suitable": "बच्चों के पढ़ने की मेज, किताबों की अलमारी, तिजोरी/लॉकर, ज़मीन-जायदाद के कागज़ और ट्रेनिंग रूम।",
+      "avoid": "टॉयलेट, कूड़ेदान, रसोई की आग और बिखरी हुई किताबें या फाइलें रखने से बचें। पढ़ाई और बचत की इस जगह को साफ़ और व्यवस्थित रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "W",
+    "order": 13,
+    "direction": "WEST",
+    "title": "THE HARVEST OF GAINS & MANIFESTATION",
+    "emoji": "🌾",
+    "element": "Space (Akasha)",
+    "guna": "Rajas-Tamas",
+    "planet": "Saturn (Shani)",
+    "planets": [
+      "saturn"
+    ],
+    "elements": [
+      "space"
+    ],
+    "gunas": [
+      "rajas",
+      "tamas"
+    ],
+    "deity": "Varun Dev",
+    "en": {
+      "core": "High profits, completing targets, wish fulfillment, and having children.",
+      "planet_label": "Saturn",
+      "planet": "Gives full reward for your hard work and fulfills wishes.",
+      "home": "Brings prosperity and timely childbirth. A toilet or kitchen here delays childbirth and blocks success.",
+      "office": "Helps hit sales targets and earn high profit. If wrong, targets stay incomplete.",
+      "health": "Controls kidneys, lower stomach, knees, and fertility (having children).",
+      "danger": "Incomplete targets, business loss, unfulfilled wishes, kidney/back pain, and delay in having children.",
+      "suitable": "Dining room, bedroom, conference room, finished goods storage, and goal/vision board.",
+      "avoid": "Toilet, kitchen stove, red/green clutter, and broken electronics. Keep the space organized and well-balanced."
+    },
+    "hi": {
+      "core": "व्यापार में अच्छा मुनाफा, लक्ष्य पूरा होना, इच्छा पूरी होना और संतान सुख।",
+      "planet_label": "शनि",
+      "planet": "मेहनत का पूरा फल देता है और मनोकामना पूरी करता है।",
+      "home": "घर में समृद्धि और समय पर संतान सुख दिलाता है। यहाँ टॉयलेट या रसोई होने से संतान होने में देरी और काम में रुकावट आती है।",
+      "office": "तय किए गए टारगेट पूरे करवाता है और अच्छा मुनाफा देता है। दोष होने पर काम अधूरे रह जाते हैं।",
+      "health": "किडनी, पेट का निचला हिस्सा, घुटने और संतान पैदा करने की क्षमता को ठीक रखता है।",
+      "danger": "काम या टारगेट अधूरे रहना, व्यापार में घाटा, इच्छा पूरी न होना, किडनी/कमर दर्द और संतान प्राप्ति में देरी।",
+      "suitable": "डाइनिंग रूम (खाने का कमरा), बेडरूम, मीटिंग रूम, तैयार माल का गोदाम और लक्ष्य/सपनों का चार्ट।",
+      "avoid": "टॉयलेट, रसोई का चूल्हा, लाल/हरा कबाड़ और खराब इलेक्ट्रॉनिक सामान रखने से बचें। जगह को संतुलित और व्यवस्थित रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "WNW",
+    "order": 14,
+    "direction": "WEST-NORTH-WEST",
+    "title": "THE EMOTIONAL RELEASE VALVE",
+    "emoji": "🍃",
+    "element": "Space-Air (Akasha-Vayu)",
+    "guna": "Tamas-Rajas",
+    "planet": "Saturn–Moon (Shani–Chandra)",
+    "planets": [
+      "saturn",
+      "moon"
+    ],
+    "elements": [
+      "space",
+      "air"
+    ],
+    "gunas": [
+      "tamas",
+      "rajas"
+    ],
+    "deity": "Mrigha Shosha",
+    "en": {
+      "core": "Letting go of stress, healing past sadness, and feeling emotionally light.",
+      "planet_label": "Saturn–Moon",
+      "planet": "Washes away mental sadness and heavy feelings.",
+      "home": "Best for washing machine/laundry. Warning: Sleeping here causes deep sadness, crying, bad habits, and depression.",
+      "office": "Good for utility/cleaning area. Placing managers in this area creates a negative environment and encourages office politics. ",
+      "health": "Controls lungs (breathing out) and mood hormones.",
+      "danger": "Deep depression, holding onto past pain, bad addictions, and suicidal thoughts.",
+      "suitable": "Washing machine, laundry basket, toilet, and short-term utility storage.",
+      "avoid": "Bedroom, kids' room, temple, and manager/owner desk. Never sleep or spend long hours sitting here."
+    },
+    "hi": {
+      "core": "टेंशन खत्म होना, पुराने दुख से बाहर निकलना और मन हल्का रहना।",
+      "planet_label": "शनि–चंद्र",
+      "planet": "मन के भारीपन और उदासी को धोकर बाहर निकालने का काम करता है।",
+      "home": "वॉशिंग मशीन और कपड़े धोने के लिए सही जगह है। चेतावनी: यहाँ सोने से इंसान पुराने दुखों, नशे की लत और गहरे डिप्रेशन में चला जाता है।",
+      "office": "सफाई का सामान रखने के लिए ठीक है। यहाँ मैनेजर को बैठाने से ऑफिस में निराशा और राजनीति बढ़ती है।",
+      "health": "फेफड़ों (सांस छोड़ने की क्रिया) और मन के मूड को संतुलित रखता है।",
+      "danger": "गहरा डिप्रेशन (अवसाद), पुराने दुख में डूबे रहना, नशे की लत और आत्महत्या के विचार।",
+      "suitable": "वॉशिंग मशीन, गंदे कपड़ों की टोकरी, टॉयलेट और सफाई का सामान रखने की जगह।",
+      "avoid": "बेडरूम, बच्चों का कमरा, मंदिर और मालिक/मैनेजर की डेस्क बनाने से बचें। यहाँ कभी न सोएं और न लंबे समय तक बैठें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "NW",
+    "order": 15,
+    "direction": "NORTH-WEST",
+    "title": "THE CATALYST OF SUPPORT & BANKING",
+    "emoji": "🤝",
+    "element": "Air (Vayu)",
+    "guna": "Rajas",
+    "planet": "Moon (Chandra)",
+    "planets": [
+      "moon"
+    ],
+    "elements": [
+      "air"
+    ],
+    "gunas": [
+      "rajas"
+    ],
+    "deity": "Vayu",
+    "en": {
+      "core": "Easy bank loans, help from others, loyal staff, winning court cases, and travel.",
+      "planet_label": "Moon",
+      "planet": "Brings public support, smooth banking, and movement.",
+      "home": "Best for guest room and loan files. If wrong, nobody helps in tough times and loans pile up. “Fight alone”",
+      "office": "Helps get bank loans, good suppliers, and fast delivery of goods. Defects cause loan rejection.",
+      "health": "Controls breathing passage, mind/moods, joints, and oxygen in blood.",
+      "danger": "Heavy debt/loans, loan rejection, staff/partner cheating, mood swings, joint pain, and long court cases.",
+      "suitable": "Guest bedroom, banking/loan files, dispatch counter, fast-moving stock, and parking.",
+      "avoid": "Toilet, heavy permanent junk, master bedroom, and blocked ventilation. Keep the air flowing and the space tidy."
+    },
+    "hi": {
+      "core": "आसानी से बैंक लोन मिलना, लोगों की मदद, वफादार स्टाफ, कोर्ट केस से छुटकारा और यात्रा।",
+      "planet_label": "चंद्रमा",
+      "planet": "लोगों का सहयोग, बैंक से लेन-देन और काम में गति लाता है।",
+      "home": "मेहमानों के कमरे (Guest Room) और लोन के कागज रखने के लिए उत्तम है। दोष होने पर मुसीबत में कोई साथ नहीं देता और कर्ज बढ़ता है। \"हर जंग अकेले ही लड़नी पड़ती है।\"",
+      "office": "बैंक लोन पास करवाता है और माल की बिक्री-सप्लाई तेज करता है। दोष होने पर लोन रिजेक्ट हो जाता है।",
+      "health": "सांस की नली, मन/भावनाएं, शरीर के जोड़ और खून में ऑक्सीजन को संभालता है।",
+      "danger": "बढ़ता कर्ज, बैंक लोन नामंजूर होना, स्टाफ या पार्टनर से धोखा, जोड़ों का दर्द और लंबे कोर्ट केस।",
+      "suitable": "मेहमानों का कमरा (गेस्ट रूम), बैंक/लोन की फाइलें, माल भेजने का काउंटर, तेज़ी से बिकने वाला सामान और पार्किंग।",
+      "avoid": "टॉयलेट, भारी स्थायी कबाड़, मुखिया का बेडरूम और बंद खिड़कियों से बचें। यहाँ हवा का प्रवाह और सफ़ाई बनाए रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "NNW",
+    "order": 16,
+    "direction": "NORTH-NORTH-WEST",
+    "title": "THE AURA OF MAGNETISM & INTIMACY",
+    "emoji": "🧲",
+    "element": "Air-Water (Vayu-Jal)",
+    "guna": "Rajas",
+    "planet": "Moon–Mercury (Chandra–Budh)",
+    "planets": [
+      "moon",
+      "mercury"
+    ],
+    "elements": [
+      "air",
+      "water"
+    ],
+    "gunas": [
+      "rajas"
+    ],
+    "deity": "Naga & Mukhya",
+    "en": {
+      "core": "Husband-wife romance, personal charm, and attracting customers to your shop.",
+      "planet_label": "Moon–Mercury",
+      "planet": "Gives sweet attraction, charm, and persuasive power.",
+      "home": "Best for newly married couples' bedroom. If wrong, husband and wife feel distant and lose charm.",
+      "office": "Best place to display main products to attract buyers. Defects reduce customer crowd.",
+      "health": "Controls reproductive organs and healthy married life.",
+      "danger": "Distance between husband and wife, dull personality, and very few customers in shop.",
+      "suitable": "Newlywed couple's bedroom, main product showcase/display, dressing area, and customer lounge.",
+      "avoid": "Toilet, dustbin, heavy storage, and dull or dirty walls. Keep the space attractive, clean, and welcoming."
+    },
+    "hi": {
+      "core": "पति-पत्नी में प्यार, व्यक्तित्व में चमक और दुकान पर ग्राहकों की भीड़।",
+      "planet_label": "चंद्र–बुध",
+      "planet": "चेहरे और बातों में आकर्षण पैदा करता है जिससे लोग खिंचे चले आते हैं।",
+      "home": "नए शादीशुदा जोड़े के बेडरूम के लिए सबसे अच्छी जगह है। दोष होने पर पति-पत्नी में दूरी और नीरसता आती है।",
+      "office": "दुकान के मुख्य सामान को दिखाने (Display) के लिए सबसे उत्तम है। दोष होने पर ग्राहक दुकान में कम आते हैं।",
+      "health": "प्रजनन अंगों और सुखी दांपत्य जीवन की ऊर्जा को ठीक रखता है।",
+      "danger": "पति-पत्नी में दूरी, व्यक्तित्व फीका पड़ना और दुकान पर ग्राहकों की कमी।",
+      "suitable": "नवविवाहित जोड़े का बेडरूम, दुकान के मुख्य सामान का डिस्प्ले/शोकेस, ड्रेसिंग एरिया और ग्राहकों के बैठने की जगह।",
+      "avoid": "टॉयलेट, कूड़ेदान, भारी स्टोरेज और गंदी या फीकी दीवारों से बचें। जगह को आकर्षक, साफ़ और सुंदर बनाए रखें।"
+    },
+    "is_active": true
+  },
+  {
+    "code": "CENTER",
+    "order": 17,
+    "direction": "CENTER • BRAHMASTHAN",
+    "title": "THE COSMIC HEART OF CREATION",
+    "emoji": "🌌",
+    "element": "Space (Akasha)",
+    "guna": "Sattva",
+    "planet": "Navagraha Axis (All 9 Planets)",
+    "planets": [
+      "sun",
+      "moon",
+      "mars",
+      "mercury",
+      "jupiter",
+      "venus",
+      "saturn",
+      "rahu",
+      "ketu"
+    ],
+    "elements": [
+      "space"
+    ],
+    "gunas": [
+      "sattva"
+    ],
+    "deity": "Brahma",
+    "en": {
+      "core": "Sends good energy to all 16 directions, family unity, and healthy childbirth.",
+      "planet_label": "All 9 Planets Center",
+      "planet": "Balances all 9 planets and sends energy to every corner of the building.",
+      "home": "Keep the center open and light for family peace and childbirth. Pillars, toilets, or stairs here block every area of life.",
+      "office": "Keeps all departments working smoothly together. Heavy machines or toilets here stop business growth.",
+      "health": "Controls the navel (Nabhi), backbone (spine), stomach core, and main nervous system.",
+      "danger": "Problems in every part of life, unknown diseases, difficulty having children, and constant home fights.",
+      "suitable": "Open courtyard, clean hall center, light rug, skylight, and free-flowing walking space.",
+      "avoid": "Pillars, staircase, toilet, kitchen, heavy furniture, and clutter. Keep the center completely open, light, and clean."
+    },
+    "hi": {
+      "core": "सभी 16 दिशाओं में अच्छी ऊर्जा भेजना, परिवार में एकता और संतान सुख।",
+      "planet_label": "नवग्रह केंद्र",
+      "planet": "यहाँ से सभी 9 ग्रहों की ऊर्जा संतुलित होकर पूरे घर या ऑफिस में फैलती है।",
+      "home": "बीच का हिस्सा खुला और साफ रखने से परिवार में प्यार और संतान सुख मिलता है। यहाँ पिलर, टॉयलेट या सीढ़ी होने से हर काम रुक जाता है।",
+      "office": "सभी विभागों में तालमेल बनाए रखता है। यहाँ भारी मशीन या टॉयलेट होने से व्यापार ठप होने लगता है।",
+      "health": "नाभि, रीढ़ की हड्डी, पेट का केंद्र और मुख्य नसों को संतुलित रखता है।",
+      "danger": "जीवन के हर काम में रुकावट, अज्ञात बीमारियां, संतान प्राप्ति में बाधा और घर में रोज कलह।",
+      "suitable": "खुला आँगन, हॉल का साफ़ बीच का हिस्सा, हल्का कालीन, रोशनदान और आने-जाने की खुली जगह।",
+      "avoid": "पिलर (खंभा), सीढ़ियाँ, टॉयलेट, रसोई, भारी फर्नीचर और कबाड़ रखने से बचें। घर के बीच के हिस्से को पूरी तरह खुला, हल्का और साफ़ रखें।"
+    },
+    "is_active": true
+  }
+]

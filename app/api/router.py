@@ -14,6 +14,7 @@ from app.api.routes import (
     admin_submissions,
     admin_tips,
     admin_uploads,
+    admin_zone_significance,
     ai,
     auth,
     billing,
@@ -52,6 +53,7 @@ api_router.include_router(admin_rules.router, prefix="/admin/rules", tags=["Admi
 api_router.include_router(admin_submissions.router, prefix="/admin/submissions", tags=["Admin Submissions"])
 api_router.include_router(admin_tips.router, prefix="/admin/tips", tags=["Admin Tips"])
 api_router.include_router(admin_uploads.router, prefix="/admin/uploads", tags=["Admin Uploads"])
+api_router.include_router(admin_zone_significance.router, prefix="/admin/zone-significance", tags=["Admin Zone Significance"])
 
 
 @api_router.get("/health")

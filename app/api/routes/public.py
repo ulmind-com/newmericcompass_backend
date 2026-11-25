@@ -63,6 +63,14 @@ async def get_tip(tip_id: str, db: AsyncIOMotorDatabase = Depends(get_database))
     return serialize_doc(doc)
 
 
+@router.get("/zone-significance", summary="The 16 zones and the Brahmasthan: what each governs")
+async def zone_significance(db: AsyncIOMotorDatabase = Depends(get_database)):
+    """Kept out of /config: it is the longest text the app reads, and only the
+    16 Zone Analysis tab needs it, so the app asks for it there and keeps a copy."""
+    cursor = db["zone_significance"].find({"is_active": True}).sort("order", 1)
+    return serialize_docs(await cursor.to_list(length=17))
+
+
 @router.get("/config", summary="App bootstrap: categories + padas in one call")
 async def app_config(db: AsyncIOMotorDatabase = Depends(get_database)):
     categories = await _active_categories(db)

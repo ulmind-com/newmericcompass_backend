@@ -180,6 +180,7 @@ async def ensure_indexes(db: AsyncIOMotorDatabase) -> None:
     await db.submissions.create_index("created_at")
     await db.admins.create_index("email", unique=True)
     await db.users.create_index("email", unique=True)
+    await db.zone_significance.create_index("code", unique=True)
 
 
 _STRUCTURAL = {"index", "quadrant", "quadrant_index", "center_deg", "start_deg",
@@ -421,6 +422,23 @@ async def _seed_day_protocols(db) -> None:
     logger.info("Seeded %d day protocols.", len(DAY_PROTOCOLS))
 
 
+_ZONE_SIGNIFICANCE_FILE = _pathlib.Path(__file__).parent / "seed_data" / "zone_significance.json"
+
+
+async def _seed_zone_significance(db) -> None:
+    """The owner's 16-zone document, written once. After that it is the admin's:
+    the seed never touches an entry that already exists, so edits survive deploys."""
+    entries = _json.loads(_ZONE_SIGNIFICANCE_FILE.read_text(encoding="utf-8"))
+    added = 0
+    for entry in entries:
+        result = await db.zone_significance.update_one(
+            {"code": entry["code"]}, {"$setOnInsert": entry}, upsert=True,
+        )
+        added += 1 if result.upserted_id else 0
+    if added:
+        logger.info("Seeded %d zone significance entries.", added)
+
+
 async def _seed_demo(db: AsyncIOMotorDatabase) -> None:
     """Insert demo users / submissions / tips so every admin page has data.
     Each collection is only touched when empty, so real sign-ups are never lost."""
@@ -509,4 +527,6 @@ async def ensure_seed_data(db: AsyncIOMotorDatabase, force: bool = False) -> Non
     else:
         logger.info("Seed skipped (already at version %d).", current)
 
+    # Outside the version gate: it only ever adds what is missing.
+    await _seed_zone_significance(db)
     await _seed_admin_from_env(db)
