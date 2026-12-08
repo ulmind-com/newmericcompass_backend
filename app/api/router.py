@@ -6,6 +6,7 @@ from app.api.routes import (
     admin_applinks,
     admin_billing,
     admin_categories,
+    admin_colour_guide,
     admin_days,
     admin_festivals,
     admin_dashboard,
@@ -54,6 +55,7 @@ api_router.include_router(admin_submissions.router, prefix="/admin/submissions",
 api_router.include_router(admin_tips.router, prefix="/admin/tips", tags=["Admin Tips"])
 api_router.include_router(admin_uploads.router, prefix="/admin/uploads", tags=["Admin Uploads"])
 api_router.include_router(admin_zone_significance.router, prefix="/admin/zone-significance", tags=["Admin Zone Significance"])
+api_router.include_router(admin_colour_guide.router, prefix="/admin/colour-guide", tags=["Admin Colour Guide"])
 
 
 @api_router.get("/health")

@@ -181,6 +181,7 @@ async def ensure_indexes(db: AsyncIOMotorDatabase) -> None:
     await db.admins.create_index("email", unique=True)
     await db.users.create_index("email", unique=True)
     await db.zone_significance.create_index("code", unique=True)
+    await db.colour_guide.create_index("code", unique=True)
 
 
 _STRUCTURAL = {"index", "quadrant", "quadrant_index", "center_deg", "start_deg",
@@ -439,6 +440,28 @@ async def _seed_zone_significance(db) -> None:
         logger.info("Seeded %d zone significance entries.", added)
 
 
+_COLOUR_GUIDE_FILE = _pathlib.Path(__file__).parent / "seed_data" / "colour_guide.json"
+
+
+async def _seed_colour_guide(db) -> None:
+    """The owner's 8-direction colour guide, written once. As with the zone
+    significances, an entry that already exists is never touched, so the
+    admin's edits survive deploys."""
+    data = _json.loads(_COLOUR_GUIDE_FILE.read_text(encoding="utf-8"))
+    added = 0
+    for zone in data["zones"]:
+        result = await db.colour_guide.update_one(
+            {"code": zone["code"]}, {"$setOnInsert": zone}, upsert=True,
+        )
+        added += 1 if result.upserted_id else 0
+    result = await db.colour_guide_info.update_one(
+        {"_id": "guide"}, {"$setOnInsert": data["info"]}, upsert=True,
+    )
+    added += 1 if result.upserted_id else 0
+    if added:
+        logger.info("Seeded %d colour guide entries.", added)
+
+
 async def _seed_demo(db: AsyncIOMotorDatabase) -> None:
     """Insert demo users / submissions / tips so every admin page has data.
     Each collection is only touched when empty, so real sign-ups are never lost."""
@@ -529,4 +552,5 @@ async def ensure_seed_data(db: AsyncIOMotorDatabase, force: bool = False) -> Non
 
     # Outside the version gate: it only ever adds what is missing.
     await _seed_zone_significance(db)
+    await _seed_colour_guide(db)
     await _seed_admin_from_env(db)

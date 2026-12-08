@@ -1,0 +1,580 @@
+{
+ "info": {
+  "title": "8-Direction Vastu Colour Guide",
+  "subtitle": "Mobile App & PDF Reference",
+  "section_title": "Direction-wise colour recommendations",
+  "how_to_use": "Choose one shade from Self Colour as the main palette. Select related shades from Enhance Colour for accents and Supportive Colour for balance. Avoid / Limit shows shades best not used as the dominant colour in that zone. Every group includes 2–3 visual colour options.",
+  "important": "These are practical, modern Vastu-inspired colour suggestions. Different Vastu schools and popular charts may recommend different shades. This guide uses gentle, low-saturation palettes and gives priority to visual comfort, daylight, room use and personal preference.",
+  "app_fields": [
+   {
+    "field": "Self Colour",
+    "show": "Show 2–3 main shades with swatches, names and HEX codes.",
+    "behaviour": "Let the user choose one as the main wall palette."
+   },
+   {
+    "field": "Enhance Colour",
+    "show": "Show 2–3 related accent shades with swatches.",
+    "behaviour": "Recommend for feature walls, cushions, décor and selected furniture."
+   },
+   {
+    "field": "Supportive Colour",
+    "show": "Show 2–3 compatible neutral or secondary shades.",
+    "behaviour": "Recommend for ceiling, flooring, curtains and adjoining spaces."
+   },
+   {
+    "field": "Avoid / Limit",
+    "show": "Show 2–3 less-preferred shades with visible swatches.",
+    "behaviour": "Use a caution label; do not call a colour universally forbidden."
+   },
+   {
+    "field": "Room-use adjustment",
+    "show": "Bedroom / kitchen / puja / study / living room.",
+    "behaviour": "Adjust shade strength according to room function and user preference."
+   },
+   {
+    "field": "Finish & light",
+    "show": "Matte / satin / gloss; natural-light level.",
+    "behaviour": "Preview the chosen shade under actual room lighting."
+   }
+  ],
+  "intensity": [
+   {
+    "category": "Self Colour",
+    "coverage": "Main wall / dominant colour.",
+    "note": "Choose one of the displayed related shades; lighter tones usually work better on large surfaces."
+   },
+   {
+    "category": "Enhance Colour",
+    "coverage": "Accent wall / décor / selected furniture.",
+    "note": "Use one or two accent shades; stronger tones look more balanced in smaller areas."
+   },
+   {
+    "category": "Supportive Colour",
+    "coverage": "Ceiling / trim / curtains / soft furnishings.",
+    "note": "Use compatible neutrals and lighter tints to keep the palette balanced."
+   },
+   {
+    "category": "Avoid / Limit",
+    "coverage": "Not recommended as the dominant colour.",
+    "note": "A small decorative item in this colour is not automatically unsuitable."
+   }
+  ],
+  "research_note": "Directional colour rules in contemporary Vastu guidance are not fully standardised. The recommendations are a simplified synthesis of commonly repeated modern palettes, not a claim that one fixed colour code is prescribed by all classical texts. Vastu colour associations are traditional design beliefs; they are not scientifically established predictors of health, wealth or outcomes.",
+  "references": "Asian Paints, “How to Select the Right Vastu Colours for Your Home”; Nidarshana Vedh, “Vastu Colour Chart by Direction”; VastuScan, “Vastu Colours for Home: Which Colour for Which Direction?”.",
+  "disclaimer": "Colour recommendations are based on traditional Vastu practices and are intended for design guidance. Actual appearance depends on lighting, material, room use and personal preference."
+ },
+ "zones": [
+  {
+   "code": "N",
+   "order": 1,
+   "direction": "NORTH",
+   "association": "Water / Mercury",
+   "self": [
+    {
+     "name": "Soft green",
+     "hex": "#B7DDBA"
+    },
+    {
+     "name": "Leaf green",
+     "hex": "#91C99B"
+    },
+    {
+     "name": "Sage",
+     "hex": "#A8BFA3"
+    }
+   ],
+   "enhance": [
+    {
+     "name": "Mint",
+     "hex": "#8FC9B2"
+    },
+    {
+     "name": "Sea green",
+     "hex": "#79BFAE"
+    },
+    {
+     "name": "Aqua green",
+     "hex": "#A5D8C5"
+    }
+   ],
+   "supportive": [
+    {
+     "name": "Pale blue",
+     "hex": "#C9E4EF"
+    },
+    {
+     "name": "Ivory",
+     "hex": "#F5F0DF"
+    },
+    {
+     "name": "Sky tint",
+     "hex": "#D9EEF4"
+    }
+   ],
+   "avoid": [
+    {
+     "name": "Strong red",
+     "hex": "#C94B43"
+    },
+    {
+     "name": "Bright orange",
+     "hex": "#E87532"
+    },
+    {
+     "name": "Hot pink",
+     "hex": "#D94E83"
+    }
+   ],
+   "guidance": "Use green as the lead shade; blue or ivory as a calm secondary.",
+   "is_active": true
+  },
+  {
+   "code": "NE",
+   "order": 2,
+   "direction": "NORTH-EAST",
+   "association": "Water / Space; Jupiter (varies)",
+   "self": [
+    {
+     "name": "Pure white",
+     "hex": "#FFFFFF"
+    },
+    {
+     "name": "Ivory",
+     "hex": "#F5F2E8"
+    },
+    {
+     "name": "Pearl",
+     "hex": "#EDEBE3"
+    }
+   ],
+   "enhance": [
+    {
+     "name": "Pale blue",
+     "hex": "#C8E4F4"
+    },
+    {
+     "name": "Ice blue",
+     "hex": "#DCEFF7"
+    },
+    {
+     "name": "Powder blue",
+     "hex": "#B9D8EA"
+    }
+   ],
+   "supportive": [
+    {
+     "name": "Butter yellow",
+     "hex": "#F3E9B8"
+    },
+    {
+     "name": "Soft lavender",
+     "hex": "#E7DDF2"
+    },
+    {
+     "name": "Warm cream",
+     "hex": "#F5E9D1"
+    }
+   ],
+   "avoid": [
+    {
+     "name": "Deep red",
+     "hex": "#8F242B"
+    },
+    {
+     "name": "Charcoal",
+     "hex": "#292B33"
+    },
+    {
+     "name": "Black",
+     "hex": "#17191D"
+    }
+   ],
+   "guidance": "Keep the zone light, uncluttered and visually quiet.",
+   "is_active": true
+  },
+  {
+   "code": "E",
+   "order": 3,
+   "direction": "EAST",
+   "association": "Sun / morning light",
+   "self": [
+    {
+     "name": "Off-white",
+     "hex": "#F4F1E8"
+    },
+    {
+     "name": "Warm white",
+     "hex": "#FFFDF5"
+    },
+    {
+     "name": "Pearl white",
+     "hex": "#EAE8DF"
+    }
+   ],
+   "enhance": [
+    {
+     "name": "Light green",
+     "hex": "#C5E2C0"
+    },
+    {
+     "name": "Pistachio",
+     "hex": "#D4E6B8"
+    },
+    {
+     "name": "Spring green",
+     "hex": "#B5D5A6"
+    }
+   ],
+   "supportive": [
+    {
+     "name": "Pale sky blue",
+     "hex": "#D5EAF4"
+    },
+    {
+     "name": "Soft cream",
+     "hex": "#F2E7CF"
+    },
+    {
+     "name": "Light aqua",
+     "hex": "#D7ECE8"
+    }
+   ],
+   "avoid": [
+    {
+     "name": "Black",
+     "hex": "#202124"
+    },
+    {
+     "name": "Dark brown",
+     "hex": "#4B3328"
+    },
+    {
+     "name": "Deep charcoal",
+     "hex": "#343638"
+    }
+   ],
+   "guidance": "Use fresh, light shades; warm accents can be small.",
+   "is_active": true
+  },
+  {
+   "code": "SE",
+   "order": 4,
+   "direction": "SOUTH-EAST",
+   "association": "Fire / Agni",
+   "self": [
+    {
+     "name": "Soft orange",
+     "hex": "#F3B16D"
+    },
+    {
+     "name": "Apricot",
+     "hex": "#F5C08D"
+    },
+    {
+     "name": "Light saffron",
+     "hex": "#F2C16B"
+    }
+   ],
+   "enhance": [
+    {
+     "name": "Coral",
+     "hex": "#E98C78"
+    },
+    {
+     "name": "Peach",
+     "hex": "#F2B09B"
+    },
+    {
+     "name": "Salmon",
+     "hex": "#EFA18E"
+    }
+   ],
+   "supportive": [
+    {
+     "name": "Cream",
+     "hex": "#F2E2C8"
+    },
+    {
+     "name": "Warm beige",
+     "hex": "#E7D2B5"
+    },
+    {
+     "name": "Champagne",
+     "hex": "#EADCC7"
+    }
+   ],
+   "avoid": [
+    {
+     "name": "Deep blue",
+     "hex": "#252C43"
+    },
+    {
+     "name": "Navy",
+     "hex": "#172B49"
+    },
+    {
+     "name": "Black",
+     "hex": "#17191D"
+    }
+   ],
+   "guidance": "Fire colours work best as controlled accents, especially in kitchens.",
+   "is_active": true
+  },
+  {
+   "code": "S",
+   "order": 5,
+   "direction": "SOUTH",
+   "association": "Fire / Mars (traditional association)",
+   "self": [
+    {
+     "name": "Soft coral",
+     "hex": "#E98C83"
+    },
+    {
+     "name": "Muted rose",
+     "hex": "#D98A86"
+    },
+    {
+     "name": "Dusty pink",
+     "hex": "#DDA3A0"
+    }
+   ],
+   "enhance": [
+    {
+     "name": "Terracotta",
+     "hex": "#C87962"
+    },
+    {
+     "name": "Warm rose",
+     "hex": "#C9787C"
+    },
+    {
+     "name": "Brick blush",
+     "hex": "#B96F61"
+    }
+   ],
+   "supportive": [
+    {
+     "name": "Peach",
+     "hex": "#E8B99C"
+    },
+    {
+     "name": "Muted ochre",
+     "hex": "#D8B16B"
+    },
+    {
+     "name": "Warm beige",
+     "hex": "#E6D1B6"
+    }
+   ],
+   "avoid": [
+    {
+     "name": "Deep blue",
+     "hex": "#202A42"
+    },
+    {
+     "name": "Midnight blue",
+     "hex": "#17233B"
+    },
+    {
+     "name": "Black",
+     "hex": "#17191D"
+    }
+   ],
+   "guidance": "Prefer muted warm tones over full-wall bright red.",
+   "is_active": true
+  },
+  {
+   "code": "SW",
+   "order": 6,
+   "direction": "SOUTH-WEST",
+   "association": "Earth / stability",
+   "self": [
+    {
+     "name": "Beige",
+     "hex": "#D9C4A0"
+    },
+    {
+     "name": "Sand",
+     "hex": "#DCC9A8"
+    },
+    {
+     "name": "Wheat",
+     "hex": "#E5D2AE"
+    }
+   ],
+   "enhance": [
+    {
+     "name": "Taupe",
+     "hex": "#A98B6D"
+    },
+    {
+     "name": "Light brown",
+     "hex": "#B69A7B"
+    },
+    {
+     "name": "Mushroom",
+     "hex": "#B7A392"
+    }
+   ],
+   "supportive": [
+    {
+     "name": "Cream",
+     "hex": "#F1E5CF"
+    },
+    {
+     "name": "Muted ochre",
+     "hex": "#D7B66D"
+    },
+    {
+     "name": "Warm ivory",
+     "hex": "#EEE3D1"
+    }
+   ],
+   "avoid": [
+    {
+     "name": "Cool blue",
+     "hex": "#8EB7D2"
+    },
+    {
+     "name": "Strong green",
+     "hex": "#3D8A55"
+    },
+    {
+     "name": "Stark white",
+     "hex": "#FFFFFF"
+    }
+   ],
+   "guidance": "Earthy neutrals are the safest base; avoid visually cold or harsh contrasts.",
+   "is_active": true
+  },
+  {
+   "code": "W",
+   "order": 7,
+   "direction": "WEST",
+   "association": "Water / Saturn (varies by school)",
+   "self": [
+    {
+     "name": "Soft blue",
+     "hex": "#AFCFE4"
+    },
+    {
+     "name": "Powder blue",
+     "hex": "#C6DDEB"
+    },
+    {
+     "name": "Muted blue",
+     "hex": "#8FB6D0"
+    }
+   ],
+   "enhance": [
+    {
+     "name": "Blue-grey",
+     "hex": "#9EADB8"
+    },
+    {
+     "name": "Silver-grey",
+     "hex": "#B9C2CA"
+    },
+    {
+     "name": "Steel blue",
+     "hex": "#829EAF"
+    }
+   ],
+   "supportive": [
+    {
+     "name": "White",
+     "hex": "#F6F6F2"
+    },
+    {
+     "name": "Pale lavender",
+     "hex": "#EEE5F3"
+    },
+    {
+     "name": "Mist grey",
+     "hex": "#E2E5E5"
+    }
+   ],
+   "avoid": [
+    {
+     "name": "Strong red",
+     "hex": "#C94B43"
+    },
+    {
+     "name": "Deep orange",
+     "hex": "#D96A2B"
+    },
+    {
+     "name": "Scarlet",
+     "hex": "#B83232"
+    }
+   ],
+   "guidance": "Use cool, calm shades; grey and white work as balancing neutrals.",
+   "is_active": true
+  },
+  {
+   "code": "NW",
+   "order": 8,
+   "direction": "NORTH-WEST",
+   "association": "Air / movement",
+   "self": [
+    {
+     "name": "White",
+     "hex": "#F4F0E5"
+    },
+    {
+     "name": "Cream",
+     "hex": "#EFE6D5"
+    },
+    {
+     "name": "Soft ivory",
+     "hex": "#F7F1E6"
+    }
+   ],
+   "enhance": [
+    {
+     "name": "Light grey",
+     "hex": "#D2D6D9"
+    },
+    {
+     "name": "Pearl grey",
+     "hex": "#DDE0E0"
+    },
+    {
+     "name": "Silver mist",
+     "hex": "#C8CED2"
+    }
+   ],
+   "supportive": [
+    {
+     "name": "Pale green",
+     "hex": "#D4E7DC"
+    },
+    {
+     "name": "Soft blue",
+     "hex": "#D6E8F1"
+    },
+    {
+     "name": "Mint tint",
+     "hex": "#DDEFE5"
+    }
+   ],
+   "avoid": [
+    {
+     "name": "Strong red",
+     "hex": "#C94B43"
+    },
+    {
+     "name": "Charcoal",
+     "hex": "#33333A"
+    },
+    {
+     "name": "Very dark brown",
+     "hex": "#403027"
+    }
+   ],
+   "guidance": "Keep the palette airy and light; use accent colours sparingly.",
+   "is_active": true
+  }
+ ]
+}

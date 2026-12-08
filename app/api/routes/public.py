@@ -71,6 +71,15 @@ async def zone_significance(db: AsyncIOMotorDatabase = Depends(get_database)):
     return serialize_docs(await cursor.to_list(length=17))
 
 
+@router.get("/colour-guide", summary="The 8-Direction Vastu Colour Guide")
+async def colour_guide(db: AsyncIOMotorDatabase = Depends(get_database)):
+    """The eight directions' shades and the guide's notes. Asked for by the 7D
+    Nexus only, so it is kept out of /config like the zone significances."""
+    zones = serialize_docs(await db["colour_guide"].find({"is_active": True}).sort("order", 1).to_list(length=8))
+    info = await db["colour_guide_info"].find_one({"_id": "guide"}, {"_id": 0, "updated_at": 0})
+    return {"info": info, "zones": zones}
+
+
 @router.get("/config", summary="App bootstrap: categories + padas in one call")
 async def app_config(db: AsyncIOMotorDatabase = Depends(get_database)):
     categories = await _active_categories(db)
