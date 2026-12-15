@@ -13,6 +13,7 @@ from app.api.routes import (
     admin_padas,
     admin_rules,
     admin_submissions,
+    admin_suggestions,
     admin_tips,
     admin_uploads,
     admin_zone_significance,
@@ -22,6 +23,7 @@ from app.api.routes import (
     public,
     push,
     submissions,
+    suggestions,
     uploads,
     users,
     vastu,
@@ -33,6 +35,7 @@ api_router = APIRouter()
 api_router.include_router(public.router, tags=["Public"])
 api_router.include_router(vastu.router, prefix="/vastu", tags=["Vastu Engine"])
 api_router.include_router(submissions.router, prefix="/submissions", tags=["Submissions"])
+api_router.include_router(suggestions.router, prefix="/suggestions", tags=["Suggestions"])
 api_router.include_router(uploads.router, prefix="/uploads", tags=["Uploads"])
 api_router.include_router(push.router, prefix="/push", tags=["Push"])
 api_router.include_router(billing.router, prefix="/billing", tags=["Billing"])
@@ -56,6 +59,7 @@ api_router.include_router(admin_tips.router, prefix="/admin/tips", tags=["Admin 
 api_router.include_router(admin_uploads.router, prefix="/admin/uploads", tags=["Admin Uploads"])
 api_router.include_router(admin_zone_significance.router, prefix="/admin/zone-significance", tags=["Admin Zone Significance"])
 api_router.include_router(admin_colour_guide.router, prefix="/admin/colour-guide", tags=["Admin Colour Guide"])
+api_router.include_router(admin_suggestions.router, prefix="/admin/suggestions", tags=["Admin Suggestions"])
 
 
 @api_router.get("/health")

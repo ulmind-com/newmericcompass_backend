@@ -182,6 +182,8 @@ async def ensure_indexes(db: AsyncIOMotorDatabase) -> None:
     await db.users.create_index("email", unique=True)
     await db.zone_significance.create_index("code", unique=True)
     await db.colour_guide.create_index("code", unique=True)
+    await db.suggestions.create_index("created_at")
+    await db.suggestions.create_index([("status", 1), ("created_at", -1)])
 
 
 _STRUCTURAL = {"index", "quadrant", "quadrant_index", "center_deg", "start_deg",
