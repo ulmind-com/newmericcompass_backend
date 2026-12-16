@@ -42,7 +42,11 @@ async def list_plans(feature: Optional[str] = None, db: AsyncIOMotorDatabase = D
         # more than one way asks for several at once: "audit,audit_credits".
         wanted = [f.strip() for f in feature.split(",") if f.strip()]
         query["$or"] = [{"feature": {"$in": wanted}}, {"features": {"$in": wanted}}]
-    cursor = db[bl.PLANS].find(query).sort([("feature", 1), ("order", 1), ("amount", 1)])
+    # A screen sold several ways lists its plans in the admin's order, not
+    # grouped by feature.
+    many = bool(feature) and "," in feature
+    sort = [("order", 1), ("amount", 1)] if many else [("feature", 1), ("order", 1), ("amount", 1)]
+    cursor = db[bl.PLANS].find(query).sort(sort)
     return serialize_docs(await cursor.to_list(length=100))
 
 
