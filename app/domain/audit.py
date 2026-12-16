@@ -5,6 +5,7 @@ zone (the same rule lookup, the same fallbacks), so an audit can never say
 something about a kitchen in the South-East that the compass does not.
 """
 
+from datetime import datetime, timedelta, timezone
 from typing import Any, Optional
 
 from fastapi import HTTPException
@@ -158,3 +159,13 @@ def full(doc: dict[str, Any]) -> dict[str, Any]:
 def as_oid(value: str) -> Optional[Any]:
     from bson import ObjectId
     return ObjectId(value) if ObjectId.is_valid(value) else None
+
+
+def is_free(cfg: AuditConfig) -> bool:
+    """Whether the admin is giving the report away today (India time)."""
+    if not cfg.free_access:
+        return False
+    if not cfg.free_until:
+        return True
+    today = datetime.now(timezone(timedelta(hours=5, minutes=30))).date().isoformat()
+    return today <= cfg.free_until

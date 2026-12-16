@@ -58,6 +58,12 @@ class AuditConfig(BaseModel):
     pricing_footer: str = ""
     report_title: str = "N5 Vastu Audit Report"
     report_disclaimer: str = ""
+    # The admin's switch to give the report away: no plan is checked and no
+    # report is taken from a pack while it is on, up to and including
+    # `free_until` (a YYYY-MM-DD date) when one is set.
+    free_access: bool = False
+    free_until: Optional[str] = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$")
+    free_label: str = "Free for a limited time"
     min_rooms: int = Field(default=1, ge=1, le=50)
     allow_extra_rooms: bool = True
     verdict_points: Dict[Tone, int] = Field(

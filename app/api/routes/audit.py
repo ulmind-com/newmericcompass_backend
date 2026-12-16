@@ -2,8 +2,8 @@
 
 Anyone may set an audit up and see its score — that is the preview, and it
 costs nothing. Generating the report is what is sold: it needs either the
-unlimited plan (`audit`) or a report from a pack (`audit_credits`), it is
-charged once, and it is kept so the user can open it and download its PDF
+unlimited plan (`audit`) or a report from a pack (`audit_credits`) — unless
+the admin has made it free — it is charged once, and it is kept so the user can open it and download its PDF
 again without paying twice.
 """
 
@@ -35,6 +35,8 @@ async def audit_config(db: AsyncIOMotorDatabase = Depends(get_database)):
          for p in cfg.property_types if p.is_active],
         key=lambda p: p.order,
     )
+    # The app needs only "is it free today"; a lapsed date reads as off.
+    cfg.free_access = au.is_free(cfg)
     return cfg
 
 
@@ -76,7 +78,9 @@ async def create_report(
     email = bl.normalize_email(current.email)
     # Read first: a request that cannot be audited must not cost a report.
     result = await au.run_audit(db, payload, locked=False)
-    await _charge(db, email)
+    free = au.is_free(await au.load_config(db))
+    if not free:
+        await _charge(db, email)
 
     user = await db.users.find_one({"email": email}, {"name": 1})
     doc = {
@@ -84,6 +88,7 @@ async def create_report(
         "user_email": email,
         "user_name": (user or {}).get("name"),
         "language": payload.language,
+        "free": free,
         "created_at": now_utc(),
     }
     inserted = await db[au.REPORTS].insert_one(doc)
