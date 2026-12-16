@@ -4,6 +4,7 @@ from fastapi import APIRouter
 
 from app.api.routes import (
     admin_applinks,
+    admin_audit,
     admin_billing,
     admin_categories,
     admin_colour_guide,
@@ -18,6 +19,7 @@ from app.api.routes import (
     admin_uploads,
     admin_zone_significance,
     ai,
+    audit,
     auth,
     billing,
     public,
@@ -40,6 +42,7 @@ api_router.include_router(uploads.router, prefix="/uploads", tags=["Uploads"])
 api_router.include_router(push.router, prefix="/push", tags=["Push"])
 api_router.include_router(billing.router, prefix="/billing", tags=["Billing"])
 api_router.include_router(ai.router, prefix="/ai", tags=["Assistant"])
+api_router.include_router(audit.router, prefix="/audit", tags=["Vastu Audit"])
 
 # ---- Auth ----
 api_router.include_router(auth.router, prefix="/auth", tags=["Admin Auth"])
@@ -60,6 +63,7 @@ api_router.include_router(admin_uploads.router, prefix="/admin/uploads", tags=["
 api_router.include_router(admin_zone_significance.router, prefix="/admin/zone-significance", tags=["Admin Zone Significance"])
 api_router.include_router(admin_colour_guide.router, prefix="/admin/colour-guide", tags=["Admin Colour Guide"])
 api_router.include_router(admin_suggestions.router, prefix="/admin/suggestions", tags=["Admin Suggestions"])
+api_router.include_router(admin_audit.router, prefix="/admin/audit", tags=["Admin Vastu Audit"])
 
 
 @api_router.get("/health")

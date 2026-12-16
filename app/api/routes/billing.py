@@ -38,8 +38,10 @@ async def list_plans(feature: Optional[str] = None, db: AsyncIOMotorDatabase = D
     query: dict = {"is_active": True}
     if feature:
         # A bundle is filed under one feature but opens several, so asking for
-        # a screen must also find the bundles that include it.
-        query["$or"] = [{"feature": feature}, {"features": feature}]
+        # a screen must also find the bundles that include it. A screen sold
+        # more than one way asks for several at once: "audit,audit_credits".
+        wanted = [f.strip() for f in feature.split(",") if f.strip()]
+        query["$or"] = [{"feature": {"$in": wanted}}, {"features": {"$in": wanted}}]
     cursor = db[bl.PLANS].find(query).sort([("feature", 1), ("order", 1), ("amount", 1)])
     return serialize_docs(await cursor.to_list(length=100))
 
@@ -189,7 +191,7 @@ async def verify_payment(
             plan_name=order["plan_name"],
             duration_days=order.get("duration_days"),
             # Only the metered feature carries a quota; the unlocks do not.
-            submission_quota=order.get("submission_quota") if feature == "submissions" else None,
+            submission_quota=order.get("submission_quota") if feature in bl.METERED else None,
             payment_id=str(result.inserted_id),
         )
     await db[bl.PAYMENT_ORDERS].update_one(

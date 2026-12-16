@@ -6,6 +6,13 @@ What the app charges for, each identified by a *feature* key:
   analysis       - unlock of the 16 Zone Analysis screen
   nexus          - unlock of the 7D Nexus screen
   vastu_analysis - unlock of Integrated Vastu Space & Environment Analysis
+  audit          - N5 Vastu Audit, unlimited: reports for as long as it runs
+  audit_credits  - N5 Vastu Audit, a pack: a number of reports that never expire
+
+The audit is sold both ways at once, so the two are kept apart: one row per
+(user, feature) cannot hold "unlimited until March" and "3 reports left,
+forever" together, and merging them would let a small pack bought during a
+yearly plan turn it into a lifetime one.
 
 A plan grants whichever of these its `features` list names, so one price can
 open several screens — a bundle — and the admin decides which. Nothing about
@@ -26,6 +33,8 @@ class Feature(StrEnum):
     NEXUS = "nexus"
     VASTU_ANALYSIS = "vastu_analysis"
     AI_ASSISTANT = "ai_assistant"
+    AUDIT = "audit"
+    AUDIT_CREDITS = "audit_credits"
 
 
 class PlanKind(StrEnum):

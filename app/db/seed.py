@@ -181,6 +181,8 @@ async def ensure_indexes(db: AsyncIOMotorDatabase) -> None:
     await db.admins.create_index("email", unique=True)
     await db.users.create_index("email", unique=True)
     await db.zone_significance.create_index("code", unique=True)
+    await db.audit_reports.create_index([("user_email", 1), ("created_at", -1)])
+    await db.audit_reports.create_index("created_at")
     await db.colour_guide.create_index("code", unique=True)
     await db.suggestions.create_index("created_at")
     await db.suggestions.create_index([("status", 1), ("created_at", -1)])
@@ -464,6 +466,36 @@ async def _seed_colour_guide(db) -> None:
         logger.info("Seeded %d colour guide entries.", added)
 
 
+_AUDIT_FILE = _pathlib.Path(__file__).parent / "seed_data" / "audit_config.json"
+
+
+async def _seed_audit(db) -> None:
+    """The N5 Vastu Audit's settings and its two plans, each written once.
+
+    Like the guides above, nothing that exists is touched: the admin's prices,
+    rooms and wording survive every deploy. The plans are matched on their
+    slug, so an admin who deletes one is not given it back — only a database
+    that has never had it is.
+    """
+    data = _json.loads(_AUDIT_FILE.read_text(encoding="utf-8"))
+    added = 0
+    result = await db.audit_config.update_one(
+        {"_id": "audit"}, {"$setOnInsert": data["config"]}, upsert=True,
+    )
+    added += 1 if result.upserted_id else 0
+    seeded = await db.meta.find_one({"_id": "audit_plans"})
+    if not seeded:
+        now = datetime.now(timezone.utc)
+        for plan in data["plans"]:
+            result = await db.plans.update_one(
+                {"slug": plan["slug"]}, {"$setOnInsert": {**plan, "created_at": now}}, upsert=True,
+            )
+            added += 1 if result.upserted_id else 0
+        await db.meta.update_one({"_id": "audit_plans"}, {"$set": {"at": now}}, upsert=True)
+    if added:
+        logger.info("Seeded %d audit entries.", added)
+
+
 async def _seed_demo(db: AsyncIOMotorDatabase) -> None:
     """Insert demo users / submissions / tips so every admin page has data.
     Each collection is only touched when empty, so real sign-ups are never lost."""
@@ -555,4 +587,5 @@ async def ensure_seed_data(db: AsyncIOMotorDatabase, force: bool = False) -> Non
     # Outside the version gate: it only ever adds what is missing.
     await _seed_zone_significance(db)
     await _seed_colour_guide(db)
+    await _seed_audit(db)
     await _seed_admin_from_env(db)

@@ -1,0 +1,83 @@
+{
+  "config": {
+    "is_active": true,
+    "title": "N5 Vastu Audit",
+    "subtitle": "Complete Home & Office Audit",
+    "card_points": ["Analysis", "Remedies", "PDF Report"],
+    "intro": "Mark the direction of every room of your property on the 16-zone N5 grid. Each placement is read against the Newmeric Compass zone rules — you get a Vastu score, the effects of every placement, its remedies and a detailed PDF report.",
+    "pricing_title": "Commercial Vastu Audit – Flexible Pricing Plans",
+    "pricing_body": "With this feature, anyone can independently conduct a Vastu audit of their home or commercial property and generate a detailed PDF report.",
+    "pricing_note": "We offer two separate options: Single User and Premium User.",
+    "pricing_footer": "Choose the plan that best suits your needs with Newmeric Compass!",
+    "report_title": "N5 Vastu Audit Report",
+    "report_disclaimer": "This report reads the directions entered for each room against the Newmeric Compass N5 16-zone rules. Directions should be taken with the compass from the centre (Brahmasthan) of the property. It is Vastu guidance and does not replace an on-site consultation.",
+    "min_rooms": 1,
+    "allow_extra_rooms": true,
+    "verdict_points": { "excellent": 100, "good": 80, "average": 55, "bad": 20 },
+    "bands": [
+      { "min": 85, "label": "Auspicious Energy", "tone": "excellent",
+        "message": "Most placements sit in their supportive zones. Keep them as they are and maintain the zones well." },
+      { "min": 70, "label": "Balanced Energy", "tone": "good",
+        "message": "The property is broadly balanced. A few placements will benefit from the remedies below." },
+      { "min": 50, "label": "Needs Attention", "tone": "average",
+        "message": "Several placements work against their zones. Follow the remedies, starting with the placements marked Avoid." },
+      { "min": 0, "label": "Energy Imbalance", "tone": "bad",
+        "message": "Many placements fall in zones that do not support them. Apply the remedies, and consider a consultation with the Acharya." }
+    ],
+    "property_types": [
+      {
+        "key": "home", "name": "Home", "icon": "home", "order": 0, "is_active": true,
+        "description": "Flats, bungalows and independent houses",
+        "rooms": [
+          { "key": "entrance", "label": "Entrance", "category_slug": "main-entrance", "weight": 1, "is_active": true },
+          { "key": "kitchen", "label": "Kitchen", "category_slug": "kitchen", "weight": 1, "is_active": true },
+          { "key": "water-tank", "label": "Water Tank", "category_slug": "overhead-water-tank", "weight": 1, "is_active": true },
+          { "key": "borewell", "label": "Boring / Borewell", "category_slug": "borewell", "weight": 1, "is_active": true },
+          { "key": "toilet", "label": "Toilet", "category_slug": "toilet", "weight": 1, "is_active": true },
+          { "key": "bedroom", "label": "Bedroom", "category_slug": "bedroom", "weight": 1, "is_active": true },
+          { "key": "staircase", "label": "Staircase", "category_slug": "staircase", "weight": 1, "is_active": true },
+          { "key": "puja-room", "label": "Puja Room", "category_slug": "puja-room", "weight": 1, "is_active": true },
+          { "key": "children-room", "label": "Children Room", "category_slug": "kids-room", "weight": 1, "is_active": true },
+          { "key": "study-room", "label": "Education Room (Study)", "category_slug": "study-room", "weight": 1, "is_active": true },
+          { "key": "children-academic", "label": "Children Academic Room", "category_slug": "childrens-room", "weight": 1, "is_active": true },
+          { "key": "locker-room", "label": "Locker Room (Safe)", "category_slug": "safe-locker", "weight": 1, "is_active": true }
+        ]
+      },
+      {
+        "key": "office", "name": "Office", "icon": "business", "order": 1, "is_active": true,
+        "description": "Offices, shops, showrooms and factories",
+        "rooms": [
+          { "key": "entrance", "label": "Entrance", "category_slug": "main-entrance", "weight": 1, "is_active": true },
+          { "key": "office-room", "label": "Office Room (Owner)", "category_slug": "office-room", "weight": 1, "is_active": true },
+          { "key": "staff", "label": "Staff Area", "category_slug": "staff-servants", "weight": 1, "is_active": true },
+          { "key": "locker", "label": "Safe / Locker", "category_slug": "safe-locker", "weight": 1, "is_active": true },
+          { "key": "pantry", "label": "Pantry (Kitchen)", "category_slug": "kitchen", "weight": 1, "is_active": true },
+          { "key": "toilet", "label": "Toilet", "category_slug": "toilet", "weight": 1, "is_active": true },
+          { "key": "store-room", "label": "Store Room", "category_slug": "store-room", "weight": 1, "is_active": true },
+          { "key": "staircase", "label": "Staircase", "category_slug": "staircase", "weight": 1, "is_active": true },
+          { "key": "lift", "label": "Lift", "category_slug": "lift-engineering", "weight": 1, "is_active": true },
+          { "key": "temple", "label": "Temple", "category_slug": "temple", "weight": 1, "is_active": true },
+          { "key": "inverter", "label": "Inverter", "category_slug": "inverter", "weight": 1, "is_active": true },
+          { "key": "water-tank", "label": "Water Tank", "category_slug": "overhead-water-tank", "weight": 1, "is_active": true },
+          { "key": "borewell", "label": "Boring / Borewell", "category_slug": "borewell", "weight": 1, "is_active": true }
+        ]
+      }
+    ]
+  },
+  "plans": [
+    {
+      "slug": "audit-single", "feature": "audit_credits", "features": ["audit_credits"],
+      "kind": "one_time", "name": "Single User",
+      "description": "Generate up to 5 PDF reports.\nUse them for any combination of residential or commercial properties, including homes, shops and factories.",
+      "amount": 9500, "currency": "INR", "duration_days": null, "submission_quota": 5,
+      "is_popular": false, "is_active": true, "order": 0
+    },
+    {
+      "slug": "audit-premium", "feature": "audit", "features": ["audit"],
+      "kind": "subscription", "name": "Premium User",
+      "description": "Enjoy unlimited Vastu audits.\nGenerate unlimited PDF reports throughout the year.",
+      "amount": 54500, "currency": "INR", "duration_days": 365, "submission_quota": null,
+      "is_popular": true, "is_active": true, "order": 1
+    }
+  ]
+}

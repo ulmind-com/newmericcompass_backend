@@ -24,7 +24,12 @@ ALL_FEATURES = [
     Feature.NEXUS,
     Feature.VASTU_ANALYSIS,
     Feature.AI_ASSISTANT,
+    Feature.AUDIT,
+    Feature.AUDIT_CREDITS,
 ]
+
+# Features that are counted, not just opened: a plan's quota applies to these.
+METERED = {Feature.SUBMISSIONS.value, Feature.AUDIT.value, Feature.AUDIT_CREDITS.value}
 
 
 def plan_features(plan: dict[str, Any]) -> list[str]:
