@@ -489,6 +489,21 @@ async def _seed_audit(db) -> None:
         {"_id": "audit", "card_points": ["Analysis", "Remedies", "PDF Report"]},
         {"$set": {"card_points": ["Analysis", "Remedies", "Generate PDF Report"]}},
     )
+    # The audit is now read pada by pada (the 32 entrances), and "Office" is
+    # "Shop/Office" (client request). Again only untouched defaults change.
+    for field, old, new in (
+        ("subtitle", 'Complete Home & Office Audit', 'Complete Home & Shop/Office Audit'), ("intro", 'Mark the direction of every room of your property on the 16-zone N5 grid. Each placement is read against the Newmeric Compass zone rules — you get a Vastu score, the effects of every placement, its remedies and a detailed PDF report.', 'Mark the pada of every room of your property on the N5 grid of 32 padas — the 32 entrances. Each room is read against the Newmeric Compass rules for its pada, and the main entrance against the 32-entrance ratings — you get a Vastu score, the effects of every placement, its remedies and a detailed PDF report.'), ("report_disclaimer", 'This report reads the directions entered for each room against the Newmeric Compass N5 16-zone rules. Directions should be taken with the compass from the centre (Brahmasthan) of the property. It is Vastu guidance and does not replace an on-site consultation.', 'This report reads the pada entered for each room against the Newmeric Compass N5 32-pada rules, and the main entrance against the 32-entrance ratings. Directions should be taken with the compass from the centre (Brahmasthan) of the property. It is Vastu guidance and does not replace an on-site consultation.'),
+    ):
+        await db.audit_config.update_one({"_id": "audit", field: old}, {"$set": {field: new}})
+    await db.audit_config.update_one(
+        {"_id": "audit", "property_types": {"$elemMatch": {"key": "office", "name": "Office"}}},
+        {"$set": {"property_types.$.name": "Shop/Office"}},
+    )
+    await db.audit_config.update_one(
+        {"_id": "audit", "entrance_points": {"$exists": False}},
+        {"$set": {"entrance_points": data["config"]["entrance_points"],
+                  "entrance_tones": data["config"]["entrance_tones"]}},
+    )
     seeded = await db.meta.find_one({"_id": "audit_plans"})
     if not seeded:
         now = datetime.now(timezone.utc)

@@ -1,8 +1,11 @@
-"""N5 Vastu Audit: a whole property read through the 16 zones at once.
+"""N5 Vastu Audit: a whole property read through the 32 padas at once.
 
-The user marks the direction of each room of a home or an office; every
-placement is read against the same rules the compass uses for one placement,
-and the readings add up to a score, a status and a report.
+The user marks the pada (one of the 32 entrances, N1–W8) of each room of a
+home, a shop or an office; every placement is read against the same rules the
+compass uses for one placement at that pada, and the readings add up to a
+score, a status and a report. The main entrance is the exception: it is read
+from the client's own 32-entrance data — each pada's entrance rating, its
+Vastu association and its challenges — exactly as the 32 Entrances tab shows.
 
 What is audited is the admin's: the property types, the rooms each one lists,
 how much each room weighs, the points a verdict is worth, the bands the score
@@ -16,6 +19,12 @@ from pydantic import BaseModel, ConfigDict, Field
 
 Tone = Literal["excellent", "good", "average", "bad"]
 
+# The client's entrance scale, best first, and how it is scored by default.
+ENTRANCE_RATINGS = ["excellent", "good", "conditional", "challenging", "avoid"]
+ENTRANCE_POINTS = {"excellent": 100, "good": 80, "conditional": 60, "challenging": 40, "avoid": 15}
+ENTRANCE_TONES = {"excellent": "excellent", "good": "good", "conditional": "average",
+                  "challenging": "bad", "avoid": "bad"}
+
 DIRECTIONS_16 = ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE",
                  "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"]
 
@@ -27,6 +36,9 @@ class AuditRoom(BaseModel):
     category_slug: str
     weight: float = Field(default=1, gt=0, le=10)
     is_active: bool = True
+    # Read from the 32-entrance data rather than the category's rules. None
+    # means "decide from the category": the main entrance is, others are not.
+    entrance: Optional[bool] = None
 
 
 class PropertyType(BaseModel):
@@ -68,6 +80,10 @@ class AuditConfig(BaseModel):
     allow_extra_rooms: bool = True
     verdict_points: Dict[Tone, int] = Field(
         default_factory=lambda: {"excellent": 100, "good": 80, "average": 55, "bad": 20})
+    # An entrance is rated on the client's five-step scale; each step's points,
+    # and the colour (tone) it is shown in, are the admin's.
+    entrance_points: Dict[str, int] = Field(default_factory=lambda: dict(ENTRANCE_POINTS))
+    entrance_tones: Dict[str, Tone] = Field(default_factory=lambda: dict(ENTRANCE_TONES))
     bands: List[ScoreBand] = Field(default_factory=list)
     property_types: List[PropertyType] = Field(default_factory=list)
 
@@ -79,7 +95,10 @@ class AuditPlacement(BaseModel):
     key: Optional[str] = Field(default=None, max_length=60)
     label: Optional[str] = Field(default=None, max_length=80)
     category_slug: str = Field(min_length=1, max_length=80)
-    dir16: str
+    # The pada, N1–W8. Apps before the 32-pada audit send only `dir16`, which
+    # is then read at the centre of that zone as before.
+    pada: Optional[str] = Field(default=None, max_length=4)
+    dir16: Optional[str] = None
     # The bearing, when it was read off the compass rather than picked.
     degree: Optional[float] = Field(default=None, ge=0, lt=360)
 
@@ -103,6 +122,23 @@ class ZoneInfo(BaseModel):
     organ: Optional[str] = None
 
 
+class PadaInfo(BaseModel):
+    """The pada a room stands in, as the 32 Entrances tab describes it."""
+    code: str
+    name: Optional[str] = None           # "Soma"
+    lord: Optional[str] = None           # "Kubera"
+    deity_english: Optional[str] = None  # "Lord of Wealth"
+    start_deg: Optional[float] = None
+    end_deg: Optional[float] = None
+    life_aspect: Optional[str] = None
+    # The client's entrance data for this pada.
+    rating: Optional[str] = None         # excellent | good | conditional | challenging | avoid
+    rating_label: Optional[str] = None   # "Conditional"
+    rating_category: Optional[str] = None
+    rating_color: Optional[str] = None
+    association: Optional[str] = None
+
+
 class RoomResult(BaseModel):
     key: Optional[str] = None
     label: str
@@ -120,6 +156,21 @@ class RoomResult(BaseModel):
     notes: Optional[str] = None
     is_configured: bool = True
     zone: ZoneInfo = Field(default_factory=ZoneInfo)
+    # "entrance": read from the 32-entrance data; "rules": from the category.
+    reading: Literal["rules", "entrance"] = "rules"
+    # The verdict in the data's own words when it says more than the tone,
+    # e.g. "Generally Avoid for Main Entrance".
+    verdict_label: Optional[str] = None
+    pada: Optional[PadaInfo] = None
+
+
+class PadaResult(BaseModel):
+    code: str
+    dir16: str
+    verdict: Tone                       # the weakest placement in it
+    score: int
+    rooms: List[str]
+    info: PadaInfo
 
 
 class ZoneResult(BaseModel):
@@ -141,6 +192,9 @@ class AuditResult(BaseModel):
     counts: Dict[Tone, int]
     rooms: List[RoomResult]
     zones: List[ZoneResult]
+    # The padas in use, in compass order from N1. Empty on reports made before
+    # the 32-pada audit.
+    padas: List[PadaResult] = Field(default_factory=list)
     # True on a preview: the verdicts are there, the effects and remedies are not.
     locked: bool = False
 
