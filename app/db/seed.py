@@ -483,6 +483,12 @@ async def _seed_audit(db) -> None:
         {"_id": "audit"}, {"$setOnInsert": data["config"]}, upsert=True,
     )
     added += 1 if result.upserted_id else 0
+    # The card's third point now reads "Generate PDF Report" (client request).
+    # Only the untouched default is changed: wording the admin wrote stays.
+    await db.audit_config.update_one(
+        {"_id": "audit", "card_points": ["Analysis", "Remedies", "PDF Report"]},
+        {"$set": {"card_points": ["Analysis", "Remedies", "Generate PDF Report"]}},
+    )
     seeded = await db.meta.find_one({"_id": "audit_plans"})
     if not seeded:
         now = datetime.now(timezone.utc)
