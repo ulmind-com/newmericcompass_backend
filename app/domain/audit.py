@@ -1,8 +1,8 @@
 """Reading a whole property: every placement through the compass's own rules.
 
 A room is read exactly as the compass reads a placement at the centre of its
-pada (the same rule lookup, the same fallbacks), so an audit can never say
-something about a kitchen in S1 that the compass does not.
+zone (the same rule lookup, the same fallbacks), so an audit can never say
+something about a kitchen in the South-East that the compass does not.
 
 The main entrance is read from the client's 32-entrance data instead — the
 pada's entrance rating, its Vastu association and its challenges — because

@@ -1,9 +1,10 @@
-"""N5 Vastu Audit: a whole property read through the 32 padas at once.
+"""N5 Vastu Audit: a whole property read through the 16 zones at once.
 
-The user marks the pada (one of the 32 entrances, N1–W8) of each room of a
-home, a shop or an office; every placement is read against the same rules the
-compass uses for one placement at that pada, and the readings add up to a
-score, a status and a report. The main entrance is the exception: it is read
+The user marks the zone of each room of a home, a shop or an office on the
+Vedic Mandalam (the 16-zone grid); every placement is read against the same
+rules the compass uses for one placement at the centre of that zone, and the
+readings add up to a score, a status and a report. The main entrance is the
+exception: it is marked by its pada (one of the 32 entrances, N1–W8) and read
 from the client's own 32-entrance data — each pada's entrance rating, its
 Vastu association and its challenges — exactly as the 32 Entrances tab shows.
 
@@ -95,8 +96,8 @@ class AuditPlacement(BaseModel):
     key: Optional[str] = Field(default=None, max_length=60)
     label: Optional[str] = Field(default=None, max_length=80)
     category_slug: str = Field(min_length=1, max_length=80)
-    # The pada, N1–W8. Apps before the 32-pada audit send only `dir16`, which
-    # is then read at the centre of that zone as before.
+    # The pada, N1–W8, for the main entrance. Every other room sends only
+    # `dir16` and is read at the centre of that zone.
     pada: Optional[str] = Field(default=None, max_length=4)
     dir16: Optional[str] = None
     # The bearing, when it was read off the compass rather than picked.
