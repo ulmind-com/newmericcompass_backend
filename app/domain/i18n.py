@@ -94,7 +94,7 @@ SKIP_KEYS = {
     "elements", "gunas", "created_at", "updated_at", "is_active", "order", "index", "feature", "features",
     "currency", "interval", "platform", "store_url", "deep_link", "share_url", "hi",
 }
-_CODE = re.compile(r"^(\d{4}-\d{2}-\d{2}T[\d:.]+Z?|#[0-9a-fA-F]{3,8}|https?://\S+|[A-Z]{1,4}\d{0,2}|[a-z0-9]+([-_][a-z0-9]+)+|\d[\d.,:%°\s-]*)$")
+_CODE = re.compile(r"^(\d{4}-\d{2}-\d{2}T[\d:.]+Z?|#[0-9a-fA-F]{3,8}|https?://\S+|[A-Z]{1,3}\d{0,2}|[a-z0-9]+([-_][a-z0-9]+)+|\d[\d.,:%°\s-]*)$")
 
 
 def is_words(text: str) -> bool:
