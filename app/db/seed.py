@@ -14,6 +14,7 @@ from motor.motor_asyncio import AsyncIOMotorDatabase
 
 from app.core.security import get_password_hash
 from app.domain.padas import DIRECTION_16, DIRECTION_16_FULL, all_padas
+from app.domain.i18n import seed_translations
 
 logger = logging.getLogger(__name__)
 
@@ -616,4 +617,5 @@ async def ensure_seed_data(db: AsyncIOMotorDatabase, force: bool = False) -> Non
     await _seed_zone_significance(db)
     await _seed_colour_guide(db)
     await _seed_audit(db)
+    await seed_translations(db)
     await _seed_admin_from_env(db)
